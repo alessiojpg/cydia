@@ -1,15 +1,15 @@
 Package: it.phi.letture
-Name: Letture
-Version: 1.0.0
+Name: bradbury
+Version: 1.0.1
 Architecture: iphoneos-arm
 Depends: firmware (>= 6.0)
 Section: Productivity
-Maintainer: Letture
+Maintainer: bradbury
 Description: Calendario offline di racconti, poesie e saggi per iPad.
-Filename: ./Letture_1.0.0_iphoneos-arm.deb
-Size: 276530
-MD5sum: 6eca584ea1d18d7819307f7fd499bc20
-SHA256: 29503def8c1c20d937e8fc24f7dc713217db5f3eeed5b8c0f00877e96d185309
+Filename: ./bradbury_1.0.1_iphoneos-arm.deb
+Size: 277252
+MD5sum: a133fe0058e2c695fc4cf39c7f20dc15
+SHA256: bcb3802feb4a50616a9b9ce365efdba61cb004ccaeb38ab978fcda588aeeb106
 
 Package: it.phi.lavagna
 Name: phi
