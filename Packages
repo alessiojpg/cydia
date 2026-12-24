@@ -76,3 +76,16 @@ Size: 26508
 MD5sum: 534a1f95225fc590dea7c119dd37f9c6
 SHA256: 4bb216caaab8c6e159d1976d6284758464a1896111537625350fe191ef0fc776
 
+Package: it.vela.browser
+Name: Vela
+Version: 1.1.0
+Architecture: iphoneos-arm
+Depends: firmware (>= 6.0)
+Section: Productivity
+Maintainer: Vela
+Description: Browser autonomo con vista leggera per iPad.
+Filename: ./Vela_1.1.0_iphoneos-arm.deb
+Size: 1703946
+MD5sum: 9c37fda048fc68b7245bcbd48d820cb6
+SHA256: 55d2fc08be475a6a0850f232dcb20abc0602a7e9481350cac70fc28300acbe51
+
