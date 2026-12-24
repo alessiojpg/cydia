@@ -78,14 +78,14 @@ SHA256: 4bb216caaab8c6e159d1976d6284758464a1896111537625350fe191ef0fc776
 
 Package: it.vela.browser
 Name: Vela
-Version: 1.2.1
+Version: 1.3.0
 Architecture: iphoneos-arm
 Depends: firmware (>= 6.0)
 Section: Productivity
 Maintainer: Vela
 Description: Browser autonomo con vista leggera per iPad.
-Filename: ./Vela_1.2.1_iphoneos-arm.deb
-Size: 1711218
-MD5sum: 12afb8035e0dbd8e9afd0d8bf59952e7
-SHA256: f8f13ccd9489e20ff93b34c8db85a86ad856c30a15fb71935fb1604ff35a7a77
+Filename: ./Vela_1.3.0_iphoneos-arm.deb
+Size: 1715484
+MD5sum: 4aaa3c762a77e0dccd04baabfc147353
+SHA256: 627785ab19c65ec0f0f2585cf70e78349740e32ac28ed9d66590689150d19180
 
