@@ -5,12 +5,12 @@ Codename: ios6
 Architectures: iphoneos-arm
 Components: main
 Description: phi per iPad
-Date: Thu, 24 Dec 2026 16:49:07 GMT
+Date: Fri, 25 Dec 2026 12:17:18 GMT
 MD5Sum:
- 4724779f8e0afb3f3c587d04cde9c2dd 2747 Packages
- d81c841fde5ebf34fe21d6d0de28c325 907 Packages.gz
- e4755a90388d93599a32c359abc2f50d 1030 Packages.bz2
+ dacecdc3e83a2daee175c826fcd2ad1a 3139 Packages
+ be485376cb990de41376b1ca68c98f7e 984 Packages.gz
+ 5bedee5b584cc2d6ce98eb2e1dd515ad 1121 Packages.bz2
 SHA256:
- af06a25e60c7a3135ccc37d550f6805753110c85f5346796b3d3d9c713c17081 2747 Packages
- e87e46500476d85296449fe78362d8905bb73302dd0c895b65ea24432afab650 907 Packages.gz
- b84bdc2dd7790d41e93440a6f09ad1e5ce428a2ec3c302c3ff93c2484949ccf2 1030 Packages.bz2
+ 5eb13b964cf406a66a2c28594c7ff9dd45bc1aa0682f1c2bb6e0246d059b2c7c 3139 Packages
+ 67623eedd9ea126f8409c79795636910a633f3b6ec66eacf28f2aac9005e39ca 984 Packages.gz
+ 0f3d1565daf5e379da7d20b2865bb62847392ddf353ad9edaed378e4f3130957 1121 Packages.bz2

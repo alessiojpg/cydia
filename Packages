@@ -89,3 +89,16 @@ Size: 2065102
 MD5sum: 25da4c525351f24e5ae4d36d10bc6c45
 SHA256: f513f64a7f02fcb589b83f92805bfcd33ced2ab314897bd99eca3517ba376def
 
+Package: it.phi.lavagna
+Name: phi
+Version: 0.2.5
+Architecture: iphoneos-arm
+Depends: firmware (>= 6.0)
+Section: Productivity
+Maintainer: phi
+Description: Lavagna giornaliera offline per iPad con post-it, ricorrenze e disegno.
+Filename: ./phi_0.2.5_iphoneos-arm.deb
+Size: 34548
+MD5sum: 50bebc3f71fd10e6ee84d40e600fdfd8
+SHA256: e9b3c77afbe2e7ce05d54363ad35e9a0648f031ae4e12cc0a076788b99872f4f
+
