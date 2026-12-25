@@ -128,3 +128,16 @@ Size: 29968
 MD5sum: a6c84895e48eaddf4f24e42dc95c32ae
 SHA256: fbb89748a605d5c633a353106f0bd287a35d6c0f8e434287c3f33bacffdacb88
 
+Package: it.phi.eno
+Name: eno
+Version: 1.2.0
+Architecture: iphoneos-arm
+Depends: firmware (>= 6.0)
+Section: Multimedia
+Maintainer: eno
+Description: Otto nastri, mixer stereo, delay, saturazione, bitcrusher ed export WAV.
+Filename: ./eno_1.2.0_iphoneos-arm.deb
+Size: 41112
+MD5sum: fc8fad65cb7bcfb96fe4c6cccf413829
+SHA256: 54c06ff91e742a248fcf06724fc0ea3f2e5611849a0c9e74b03d5b02a8570c58
+
